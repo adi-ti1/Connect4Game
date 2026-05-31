@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html>
+
+<body>
+
+    <h1>WebSocket Test</h1>
+
+    <button onclick="connectSocket()">
+        Connect WebSocket
+    </button>
+
+    <script>
+
+        function connectSocket() {
+            const socket =
+                new WebSocket(
+                    "ws://" + (window.location.hostname || "10.187.90.209") + ":8080/ws"
+                );
+
+            socket.onopen = () => {
+                console.log(
+                    "Connected!"
+                );
+
+                alert(
+                    "Connected to WebSocket!"
+                );
+
+                // socket.send(
+                //     "Hello Server"
+                // );
+
+                socket.send(
+                    JSON.stringify({
+                        // type: "PING",
+                        // content: "Hello Server"
+                        type: "MAKE_MOVE",
+                        column: 3
+                    })
+                );
+
+            };
+
+            socket.onmessage = (event) => {
+                console.log(
+                    "Server:",
+                    event.data
+                );
+
+                const data =
+                    JSON.parse(event.data);
+
+                console.log(data);
+
+                if (data.type === "GAME_START") {
+                    alert(
+                        "Game Started!\n" +
+                        "You are Player " +
+                        data.player
+                    );
+                }
+
+                if (
+                    data.type ===
+                    "PLAYER_DISCONNECTED"
+                ) {
+                    alert(
+                        "Opponent disconnected"
+                    );
+                }
+
+                // alert(
+                //     "Message from server: " +
+                //     event.data
+                // );
+
+                alert(
+                    data.content
+                );
+
+            };
+
+            socket.onclose = () => {
+                console.log(
+                    "Disconnected"
+                );
+            };
+        }
+
+    </script>
+
+</body>
+
+</html>

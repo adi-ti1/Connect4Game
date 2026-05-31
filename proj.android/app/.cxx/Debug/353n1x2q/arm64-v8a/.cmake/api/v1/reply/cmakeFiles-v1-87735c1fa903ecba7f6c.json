@@ -1,0 +1,1067 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "/Users/aditi/Desktop/Gameproject/Connect4Game/Source/*.c",
+			"paths" : [],
+			"recurse" : true
+		},
+		{
+			"expression" : "/Users/aditi/Desktop/Gameproject/Connect4Game/Source/*.cpp",
+			"paths" : 
+			[
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/AppDelegate.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/MainScene.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/bot/BotPlayer.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/game/BoardManager.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/managers/TurnManager.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/networking/NetworkManager.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/scenes/GameScene.cpp",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/scenes/MainMenuScene.cpp"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/Users/aditi/Desktop/Gameproject/Connect4Game/Source/*.h",
+			"paths" : 
+			[
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/AppDelegate.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/MainScene.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/audio/AudioEngine.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/axmol.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/bot/BotPlayer.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/game/BoardManager.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/game/BotDifficulty.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/game/GameMode.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/managers/TurnManager.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/networking/NetworkManager.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/scenes/GameScene.h",
+				"/Users/aditi/Desktop/Gameproject/Connect4Game/Source/scenes/MainMenuScene.h"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/Users/aditi/Desktop/Gameproject/Connect4Game/Source/*.hpp",
+			"paths" : [],
+			"recurse" : true
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "proj.android/app/.cxx/Debug/353n1x2q/arm64-v8a/CMakeFiles/4.1.2-gc33710e/CMakeSystem.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/android.toolchain.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/android-legacy.toolchain.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/platforms.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Initialize.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/hooks/pre/Android-Initialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linux-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "proj.android/app/.cxx/Debug/353n1x2q/arm64-v8a/CMakeFiles/4.1.2-gc33710e/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "proj.android/app/.cxx/Debug/353n1x2q/arm64-v8a/CMakeFiles/4.1.2-gc33710e/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/hooks/pre/Android.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linux.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/UnixPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/Clang-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/Clang.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Clang-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Clang.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/hooks/pre/Android-Clang.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/ndk/23.2.8568313/build/cmake/flags.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Linker/LLD-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Linker/LLD.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Android-LLD-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-LLD-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-LLD.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/Clang-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/Clang.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Clang-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Clang.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Linker/LLD-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Linker/LLD.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Android-LLD-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-LLD-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-LLD.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/cmake/Modules/AXBuildSet.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/cmake/Modules/AXGLSLCC.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/cmake/Modules/AXBuildHelpers.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeParseArguments.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/cmake/Modules/AXConfigDefine.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/1k/platforms.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "proj.android/app/.cxx/Debug/353n1x2q/arm64-v8a/CMakeFiles/4.1.2-gc33710e/CMakeASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeASMInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/Clang-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Compiler/Clang.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Clang-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Android-Clang.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeASMLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Android-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Android-GNU-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "proj.android/app/.cxx/Debug/353n1x2q/arm64-v8a/CMakeFiles/4.1.2-gc33710e/CMakeASM_NASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeASM_NASMInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeASMInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeASM_NASMLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CMakeASMLinkerInformation.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/cmake/Modules/AXConfigDepend.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/SharedLoader.java.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeDependentOption.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/axmolver.h.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/2d/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/3d/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/platform/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/physics/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/physics3d/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/math/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/navmesh/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/renderer/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/base/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/ui/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/network/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/audio/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/renderer/RenderConsts.h.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckIncludeFile.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckFlagCommonConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCSourceRuns.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckSourceRuns.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/1k/fetch.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/fmt/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeParseArguments.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/GNUInstallDirs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCXXCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/fmt/support/cmake/JoinPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakePackageConfigHelpers.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/WriteBasicConfigVersionFile.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/fmt/support/cmake/fmt.pc.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/fmt/support/cmake/fmt-config.cmake.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/android-specific/cpufeatures/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/zlib/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/websocket-parser/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/png/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/box2d/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/chipmunk/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/chipmunk/src/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/freetype/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckIncludeFile.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeDependentOption.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPNG.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindZLIB.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindZLIB.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/GNUInstallDirs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CPack.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CPackComponent.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Templates/CPackConfig.cmake.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Templates/CPackConfig.cmake.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/recast/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/bullet/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/jpeg-turbo/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openssl/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/webp/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/pugixml/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/xxhash/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/fastlz/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/clipper2/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/ConvertUTF/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/poly2tri/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/astcenc/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/lua/plainlua/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/lua/tolua/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/lua/lua-cjson/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/curl/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openal/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckFunctionExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckLibraryExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckIncludeFile.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckIncludeFiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckSymbolExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCXXCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckStructHasMember.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakePackageConfigHelpers.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/WriteBasicConfigVersionFile.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/GNUInstallDirs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openal/cmake/FindOboe.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openal/cmake/FindOpenSL.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindGit.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/Users/aditi/Library/Android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openal/version.h.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openal/config.h.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/openal/openal.pc.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/ogg/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/glad/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/unzip/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/llhttp/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/yasio/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/3rdparty/simdjson/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/GUI/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/assets-manager/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/Particle3D/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/physics-nodes/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/spine/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/DragonBones/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/fairygui/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/ImGui/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/Inspector/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/SDFGen/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/cocostudio/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/cocoscreator/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/scripting/lua-bindings/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/extensions/JSONDefault/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/Users/aditi/Desktop/parchisi/axmol/core/platform/android/CMakeLists.txt"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "/Users/aditi/Desktop/Gameproject/Connect4Game/proj.android/app/.cxx/Debug/353n1x2q/arm64-v8a",
+		"source" : "/Users/aditi/Desktop/Gameproject/Connect4Game"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

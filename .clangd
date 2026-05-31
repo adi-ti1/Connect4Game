@@ -1,0 +1,15 @@
+CompileFlags:
+  CompilationDatabase: build/
+
+InlayHints:
+  Enabled: true
+  ParameterHints: true
+  TypeHints: true
+  DeducedTypes: true
+
+Diagnostics:
+  Suppress:
+    - "no_member"
+    - "unknown_warning_option"
+    - "unused-includes"
+  UnusedIncludes: None

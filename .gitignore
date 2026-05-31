@@ -1,0 +1,39 @@
+# IDE and System Files
+.DS_Store
+.vscode/
+.clangd/
+.cache/
+compile_commands.json
+*.log
+backend/backend.log
+
+# C++ Build & Output Files
+build/
+bin/
+runtime/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.wasm
+
+# Go Backend Binaries
+backend/connect4-backend
+backend/connect4-backend.exe
+
+# Android Build & Properties Files
+.gradle/
+proj.android/.gradle/
+proj.android/app/build/
+proj.android/local.properties
+proj.android/local.properties.*
+proj.android/.cxx/
+proj.android/build/
+errorlog.txt
+
+# CMake / Temporary Build Artefacts
+CMakeSettings.json
+cmake-build-*/
+out/
