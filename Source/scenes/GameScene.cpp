@@ -405,6 +405,9 @@
 // #include "json/document.h"
 #include "rapidjson/document.h"
 
+// Set this to true to connect to the live online production server, or false for local development
+#define USE_PRODUCTION_SERVER true
+
 using namespace ax;
 
 Scene* GameScene::createScene()
@@ -504,10 +507,14 @@ void GameScene::setGameMode(GameMode mode)
 
     if (currentMode == GameMode::ONLINE_MULTIPLAYER)
     {
+#if USE_PRODUCTION_SERVER
+        NetworkManager::getInstance().connect("wss://connect4game-wu6g.onrender.com/ws");
+#else
 #if AX_TARGET_PLATFORM == AX_PLATFORM_ANDROID
         NetworkManager::getInstance().connect("ws://10.0.2.2:8080/ws");
 #else
         NetworkManager::getInstance().connect("ws://127.0.0.1:8080/ws");
+#endif
 #endif
 
         NetworkManager::getInstance().onMessageReceived = [this](const std::string& message) {
@@ -593,10 +600,14 @@ void GameScene::setGameMode(GameMode mode)
     }
     else if (currentMode == GameMode::PLAYER_VS_BOT)
     {
+#if USE_PRODUCTION_SERVER
+        NetworkManager::getInstance().connect("wss://connect4game-wu6g.onrender.com/ws?mode=bot");
+#else
 #if AX_TARGET_PLATFORM == AX_PLATFORM_ANDROID
         NetworkManager::getInstance().connect("ws://10.0.2.2:8080/ws?mode=bot");
 #else
         NetworkManager::getInstance().connect("ws://127.0.0.1:8080/ws?mode=bot");
+#endif
 #endif
 
         NetworkManager::getInstance().onMessageReceived = [this](const std::string& message) {
